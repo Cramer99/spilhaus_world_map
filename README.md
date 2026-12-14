@@ -1,6 +1,6 @@
 ## Spilhaus One World Ocean Map
 
-![Spilhaus map of the world ocean showing warm and cool currents](spilhaus_ocean_currents_2.png)
+![Spilhaus map of the world ocean showing warm and cool currents](spilhaus_ocean_currents_2.png.png)
 
 - **Question:** How do warm and cool currents move through one connected ocean?
 - **Tools:** ArcGIS Pro
